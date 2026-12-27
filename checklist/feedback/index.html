@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>发送反馈 · 小简 · Tiko</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<main>
+  <p class="lang"><a href="../support/">支持</a> · <a href="../privacy/">隐私政策</a></p>
+
+  <h1>发送反馈</h1>
+  <p class="sub">小简 · Tiko — A minimal checklist.</p>
+
+  <p>遇到问题、有建议，或者想说什么，都可以写在这里告诉我们。中英文都可以。</p>
+  <p class="small">Found a bug, have an idea, or just want to say hi? Write to us in English or Chinese.</p>
+
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="9bc618a6-a142-4186-9ab7-f3743b52bf6f">
+    <input type="hidden" name="subject" value="小简 / Tiko — Feedback">
+    <input type="hidden" name="from_name" value="小简 / Tiko feedback form">
+
+    <label for="message">反馈内容 / Message <span aria-hidden="true">*</span></label>
+    <textarea id="message" name="message" required placeholder="写下你的反馈… / Write your feedback…"></textarea>
+
+    <label for="email">联系邮箱（选填） / Email (optional)</label>
+    <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com">
+    <p class="small sub">留下邮箱，我们回复时才能找到你。 / Leave an email so we can reply to you.</p>
+
+    <!-- botcheck: real people never tick this -->
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <button type="submit">发送 / Send</button>
+  </form>
+
+  <p class="small sub">表单由第三方服务 Web3Forms 提供，内容会转发到我们的支持邮箱 <a href="mailto:support@zz.studio">support@zz.studio</a>。请不要填写敏感个人信息。详见<a href="../privacy/">隐私政策</a>。<br>
+  This form is provided by Web3Forms and is forwarded to support@zz.studio. Please do not include sensitive personal information. See the <a href="../privacy/">Privacy Policy</a>.</p>
+
+  <p class="small">也可以直接发邮件：<a href="mailto:support@zz.studio">support@zz.studio</a></p>
+
+  <footer>
+    <a href="../../">zz.studio</a> · <a href="../support/">Support</a> · <a href="../privacy/">Privacy Policy</a> · © 2026 zz.studio
+  </footer>
+</main>
+</body>
+</html>
